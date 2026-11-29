@@ -29,13 +29,18 @@ window.ZODIAC = {
     { src: "menu/10-shooter-soju-beer.jpg", title: "SHOOTER · SOJU · BEER", category: "cocktail" },
     { src: "menu/11-wine.jpg", title: "WINE", category: "spirits" },
     { src: "menu/12-mocktail-soft-drinks.jpg", title: "MOCKTAIL · SOFT DRINKS", category: "cocktail" },
-    { src: "menu/13-tequila-liqueur.jpg", title: "TEQUILA · LIQUEUR", category: "spirits" }
+    { src: "menu/13-tequila-liqueur.jpg", title: "TEQUILA · LIQUEUR", category: "spirits" },
+    { src: "menu/11-starters-bar-bites.jpg", title: "STARTERS · BAR BITES", category: "food" },
+    { src: "menu/12-mains.jpg", title: "MAINS", category: "food" },
+    { src: "menu/13-pasta-spaghetti.jpg", title: "PASTA & SPAGHETTI", category: "food" },
+    { src: "menu/14-desserts.jpg", title: "DESSERTS", category: "food" }
   ],
   categories: [
     { id: "all", label: "All" },
     { id: "combo", label: "Combo" },
     { id: "spirits", label: "Spirits & Wine" },
-    { id: "cocktail", label: "Cocktails & Drinks" }
+    { id: "cocktail", label: "Cocktails & Drinks" },
+    { id: "food", label: "Food & Desserts" }
   ],
   links: [
     {
