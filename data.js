@@ -17,28 +17,25 @@ window.ZODIAC = {
     { src: "events/02-ladies-paradise.jpg", title: "LADIES PARADISE · EVERY WEDNESDAY" }
   ],
   menu: [
-    { src: "menu/01-premium-combo.jpg", title: "PREMIUM COMBO", category: "combo" },
-    { src: "menu/02-bottle-combo.jpg", title: "BOTTLE COMBO", category: "combo" },
-    { src: "menu/03-tequila-liqueur.jpg", title: "TEQUILA · LIQUEUR", category: "spirits" },
-    { src: "menu/04-whiskey.jpg", title: "WHISKEY", category: "spirits" },
+    { src: "menu/01-bottle-combo.jpg", title: "BOTTLE COMBO", category: "combo" },
+    { src: "menu/02-premium-combo.jpg", title: "PREMIUM COMBO", category: "combo" },
+    { src: "menu/03-entry-combo.jpg", title: "ENTRY COMBO", category: "combo" },
+    { src: "menu/04-house-spirit-combo.jpg", title: "HOUSE SPIRIT COMBO", category: "combo" },
     { src: "menu/05-cognac.jpg", title: "COGNAC", category: "spirits" },
     { src: "menu/06-vodka-rum-gin.jpg", title: "VODKA · RUM · GIN", category: "spirits" },
-    { src: "menu/07-wine.jpg", title: "WINE", category: "spirits" },
-    { src: "menu/08-champagne-sparkling.jpg", title: "CHAMPAGNE & SPARKLING", category: "spirits" },
-    { src: "menu/09-classic-cocktail.jpg", title: "CLASSIC COCKTAIL", category: "cocktail" },
-    { src: "menu/10-mocktail-soft-drinks.jpg", title: "MOCKTAIL · SOFT DRINKS", category: "cocktail" },
-    { src: "menu/15-shooter-soju-beer.jpg", title: "SHOOTER · SOJU · BEER", category: "cocktail" },
-    { src: "menu/11-starters-bar-bites.jpg", title: "STARTERS · BAR BITES", category: "food" },
-    { src: "menu/12-mains.jpg", title: "MAINS", category: "food" },
-    { src: "menu/13-pasta-spaghetti.jpg", title: "PASTA & SPAGHETTI", category: "food" },
-    { src: "menu/14-desserts.jpg", title: "DESSERTS", category: "food" }
+    { src: "menu/07-classic-cocktail.jpg", title: "CLASSIC COCKTAIL", category: "cocktail" },
+    { src: "menu/08-whisky.jpg", title: "WHISKY", category: "spirits" },
+    { src: "menu/09-champagne-sparkling.jpg", title: "CHAMPAGNE & SPARKLING", category: "spirits" },
+    { src: "menu/10-shooter-soju-beer.jpg", title: "SHOOTER · SOJU · BEER", category: "cocktail" },
+    { src: "menu/11-wine.jpg", title: "WINE", category: "spirits" },
+    { src: "menu/12-mocktail-soft-drinks.jpg", title: "MOCKTAIL · SOFT DRINKS", category: "cocktail" },
+    { src: "menu/13-tequila-liqueur.jpg", title: "TEQUILA · LIQUEUR", category: "spirits" }
   ],
   categories: [
     { id: "all", label: "All" },
     { id: "combo", label: "Combo" },
     { id: "spirits", label: "Spirits & Wine" },
-    { id: "cocktail", label: "Cocktails & Drinks" },
-    { id: "food", label: "Food & Desserts" }
+    { id: "cocktail", label: "Cocktails & Drinks" }
   ],
   links: [
     {
