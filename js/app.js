@@ -230,6 +230,7 @@
   function renderGallery() {
     var items = list();
     if (!items.length) return;
+    gallery.classList.toggle("is-events", mode === "events");
     visible = visibleItems();
     gallery.innerHTML = visible.map(function (it) {
       var abs = items.indexOf(it);

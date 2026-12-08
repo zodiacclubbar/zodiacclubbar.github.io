@@ -850,3 +850,9 @@ body.theme-bar { position: relative; }
 .lightbox-desc{background:linear-gradient(180deg,rgba(234,98,0,.24),rgba(20,20,28,.92));border-top:2px solid #ea6200}
 .lb-desc-row .lb-lang{background:#ea6200;color:#fff}
 .lb-desc-row + .lb-desc-row:not([hidden]){border-top-color:rgba(234,98,0,.3)}
+
+/* Events list: poster + title + description read as one card (no divider line inside the card) */
+.gallery-desc{border-top:0;background:none}
+.gallery.is-events .gallery-item{margin:0 0 40px;border:1.5px solid rgba(234,98,0,.5);border-radius:18px;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.gallery.is-events .gallery-item:last-child{margin-bottom:12px}
+.gallery.is-events .gallery-cap{background:linear-gradient(180deg,rgba(234,98,0,.16),rgba(234,98,0,.05))}
