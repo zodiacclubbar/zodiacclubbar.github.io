@@ -13,7 +13,7 @@ window.ZODIAC = {
         vi: "Thứ Năm hàng tuần là NO LIMIT NIGHT tại ZODIAC SOCIAL CLUB. Mua 1 tặng 1 cho tất cả đồ uống trong menu, cùng màn trình diễn sexy dance sôi động của hai vũ công từ 22:30 đến 00:30."
       }
     },
-    { src: "events/01-upcoming-schedule.jpg", title: "UPCOMING SCHEDULE" },
+    { src: "events/01-december-2026-schedule.jpg", title: "DECEMBER 2026 SCHEDULE" },
     { src: "events/02-ladies-paradise.jpg", title: "LADIES PARADISE · EVERY WEDNESDAY" }
   ],
   menu: [
