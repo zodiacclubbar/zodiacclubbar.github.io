@@ -6,6 +6,14 @@ window.ZODIAC = {
   hotline: "+84-327-000-272",
   events: [
     {
+      src: "events/04-grand-opening-wokeup.jpg",
+      title: "GRAND OPENING · WED 16.12 · DJ WOKEUP",
+      desc: {
+        en: "GRAND OPENING at ZODIAC SOCIAL CLUB on Wednesday, December 16, 2026, with special guest DJ WOKEUP on the decks.",
+        vi: "GRAND OPENING tại ZODIAC SOCIAL CLUB vào Thứ Tư, ngày 16/12/2026, với khách mời đặc biệt DJ WOKEUP."
+      }
+    },
+    {
       src: "events/03-no-limit-night.jpg",
       title: "NO LIMIT NIGHT · EVERY THURSDAY",
       desc: {
