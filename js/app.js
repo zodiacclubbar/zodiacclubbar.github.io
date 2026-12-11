@@ -2,6 +2,8 @@
   "use strict";
 
   const data = window.ZODIAC;
+  // An event with `until` (ISO time with offset, e.g. "2026-12-12T06:00:00+07:00") hides itself after that time.
+  if (data && data.events) data.events = data.events.filter(function (e) { return !e.until || !(Date.now() >= Date.parse(e.until)); });
   if (!data) return;
 
   const $ = (sel, root) => (root || document).querySelector(sel);
