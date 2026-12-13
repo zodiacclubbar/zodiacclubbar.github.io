@@ -8,6 +8,7 @@ window.ZODIAC = {
     {
       src: "events/04-grand-opening-wokeup.jpg",
       title: "GRAND OPENING · WED 16.12 · DJ WOKEUP",
+      until: "2026-12-17T06:00:00+07:00",
       desc: {
         en: "GRAND OPENING at ZODIAC SOCIAL CLUB on Wednesday, December 16, 2026, with special guest DJ WOKEUP on the decks.",
         vi: "GRAND OPENING tại ZODIAC SOCIAL CLUB vào Thứ Tư, ngày 16/12/2026, với khách mời đặc biệt DJ WOKEUP."
