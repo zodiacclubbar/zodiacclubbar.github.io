@@ -5,6 +5,7 @@ window.ZODIAC = {
   pageUrl: "https://zodiacclubbar.github.io/",
   hotline: "+84-327-000-272",
   events: [
+    { src: "events/07-4th-anniversary-1512.jpg", title: "4TH ANNIVERSARY · TUE 15.12 · PRIVATE PARTY", until: "2026-12-16T06:00:00+07:00" },
     {
       src: "events/04-grand-opening-wokeup.jpg",
       title: "GRAND OPENING · WED 16.12 · DJ WOKEUP",
