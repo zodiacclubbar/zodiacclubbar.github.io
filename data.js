@@ -5,7 +5,6 @@ window.ZODIAC = {
   pageUrl: "https://zodiacclubbar.github.io/",
   hotline: "+84-327-000-272",
   events: [
-    { src: "events/05-friday-1112-table-packages.jpg", title: "FRIDAY NIGHT 11.12 · TABLE PACKAGES", until: "2026-12-12T06:00:00+07:00" },
     {
       src: "events/04-grand-opening-wokeup.jpg",
       title: "GRAND OPENING · WED 16.12 · DJ WOKEUP",
@@ -14,6 +13,7 @@ window.ZODIAC = {
         vi: "GRAND OPENING tại ZODIAC SOCIAL CLUB vào Thứ Tư, ngày 16/12/2026, với khách mời đặc biệt DJ WOKEUP."
       }
     },
+    { src: "events/06-grand-opening-table-packages.jpg", title: "GRAND OPENING · WED 16.12 · TABLE PACKAGES", until: "2026-12-17T06:00:00+07:00" },
     {
       src: "events/03-no-limit-night.jpg",
       title: "NO LIMIT NIGHT · EVERY THURSDAY",
