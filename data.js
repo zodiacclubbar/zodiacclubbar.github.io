@@ -8,15 +8,15 @@ window.ZODIAC = {
     {
       src: "events/08-xmas-1-party-gifts.jpg",
       title: "CHRISTMAS AT ZODIAC · 24 – 25.12",
-      until: "2026-12-26T06:00:00+07:00",
+      until: "2026-12-26T10:00:00+07:00",
       desc: {
         en: "SANTA IS COMING TO ZODIAC 🎅🏻\n🎁 Total prizes worth up to 20,000,000 VND.\n❄️ 100% of guests get a gift.\n🎅🏻 Hundreds of surprise gifts from Santa.\n🍸 Cocktails and a festive atmosphere.\n🔥 Music and the party go on until 4AM.\nWhether you're on the Naughty List or the Nice List this year, Santa still has a gift for you at Zodiac.\n📅 December 24th – 25th, 2026",
         vi: "SANTA IS COMING TO ZODIAC 🎅🏻\n🎁 Tổng giá trị giải thưởng lên đến 20.000.000 VNĐ.\n❄️ 100% NHẬN QUÀ\n🎅🏻 Hàng trăm phần quà bất ngờ từ Santa.\n🍸 Những ly cocktail cùng không khí lễ hội.\n🔥 Âm nhạc và cuộc vui kéo dài đến 4AM.\nDù năm nay bạn nằm trong Naughty List hay Nice List, Santa vẫn có quà dành cho bạn tại Zodiac.\n📅 December 24th – 25th, 2026"
       }
     },
-    { src: "events/08-xmas-2-santa-surprise.jpg", title: "CHRISTMAS AT ZODIAC · SANTA SURPRISE", until: "2026-12-26T06:00:00+07:00" },
-    { src: "events/08-xmas-3-cocktail-menu.jpg", title: "CHRISTMAS AT ZODIAC · COCKTAIL MENU", until: "2026-12-26T06:00:00+07:00" },
-    { src: "events/08-xmas-4-packages.jpg", title: "CHRISTMAS AT ZODIAC · XMAS PACKAGES", until: "2026-12-26T06:00:00+07:00" },
+    { src: "events/08-xmas-2-santa-surprise.jpg", title: "CHRISTMAS AT ZODIAC · SANTA SURPRISE", until: "2026-12-26T10:00:00+07:00" },
+    { src: "events/08-xmas-3-cocktail-menu.jpg", title: "CHRISTMAS AT ZODIAC · COCKTAIL MENU", until: "2026-12-26T10:00:00+07:00" },
+    { src: "events/08-xmas-4-packages.jpg", title: "CHRISTMAS AT ZODIAC · XMAS PACKAGES", until: "2026-12-26T10:00:00+07:00" },
     {
       src: "events/03-no-limit-night.jpg",
       title: "NO LIMIT NIGHT · EVERY THURSDAY",
